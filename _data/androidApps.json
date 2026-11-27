@@ -1,0 +1,47 @@
+[
+  {
+    "name": "LEXIO",
+    "tagline": "Scripture word game",
+    "package": "nz.co.kraftdigital.lexio",
+    "status": "Production",
+    "internalTest": "https://play.google.com/apps/internaltest/4701208431701736752",
+    "consoleAppId": "4976267314967300367",
+    "repo": "https://github.com/Kraft-Digital/lexio"
+  },
+  {
+    "name": "ScrollKeeper",
+    "tagline": "Journey Through Scripture",
+    "package": "nz.co.kraftdigital.scrollkeeper",
+    "status": "Internal testing",
+    "internalTest": "https://play.google.com/apps/internaltest/4701119604049738907",
+    "consoleAppId": "4972514889164177644",
+    "repo": "https://github.com/ByteGP/scrollkeeper-android"
+  },
+  {
+    "name": "GymCrew",
+    "tagline": "Workout tracker",
+    "package": "nz.co.kraftdigital.gymcrew",
+    "status": "Internal testing",
+    "internalTest": "https://play.google.com/apps/internaltest/4700067910941847899",
+    "consoleAppId": "4972856482494553774",
+    "repo": "https://github.com/Kraft-Digital/GymCrew"
+  },
+  {
+    "name": "Nestbound",
+    "tagline": "Home-together game",
+    "package": "nz.co.kraftdigital.nestboundgame",
+    "status": "Production",
+    "internalTest": "https://play.google.com/apps/internaltest/4701664662994815247",
+    "consoleAppId": "4974606607968558298",
+    "repo": "https://github.com/ByteGP/nestbound"
+  },
+  {
+    "name": "Viv: Energy & Recovery",
+    "tagline": "Health and recovery",
+    "package": "nz.co.kraftdigital.viv",
+    "status": "Production",
+    "internalTest": "https://play.google.com/apps/internaltest/4700962349627761894",
+    "consoleAppId": "4974780667917568771",
+    "repo": "https://github.com/ByteGP/healthdebug"
+  }
+]
